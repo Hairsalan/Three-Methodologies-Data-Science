@@ -163,7 +163,7 @@ a small synthetic file (labels, dates, duplicates), and another checks these exa
    * Check, **decisive range** (p_MC ≤ 0.01; added after review cycle 1):
      * Transaction level: tail p ≈ Monte Carlo p (median ratio about 1.0), while the normal tail is anti-conservative (about 0.4).
      * Customer level: the null variance is well below the mean (variance/mean 0.71), so the Poisson part makes the tail p
-       about 3× too large, and the normal tail tracks the Monte Carlo p (about 0.9).
+       about 3× too large, and the normal tail tracks the Monte Carlo p (about 0.8).
    * Monte Carlo q (B = 1,999, BH): 0 / 0 rules, smallest q 0.060 / 0.066. Six customer rules sit at the floor, so this test
      is resolution-limited. It is consistent with the verdict but does not confirm a null.
    * Consequence: the amended decision statistic (conservative tail p) is kept, but the **customer-level verdict is inconclusive**. Under the normal

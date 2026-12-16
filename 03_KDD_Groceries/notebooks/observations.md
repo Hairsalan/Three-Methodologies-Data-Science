@@ -96,7 +96,7 @@
     * Transaction level: tail p ≈ Monte Carlo p (median ratio about 1.0), while the normal tail is anti-conservative (about 0.4).
       The negative transaction verdict is therefore well supported.
     * Customer level: the null variance is well below the mean (median variance/mean 0.71), so the Poisson part inflates the
-      tail p about 3×. There the normal tail tracks the Monte Carlo p (ratio about 0.9).
+      tail p about 3×. There the normal tail tracks the Monte Carlo p (ratio about 0.8).
   * Under the normal tail, 15 customer rules (7 itemsets) would pass FDR, and 13 of them also have lift > 1 in both years
     (e.g. {rolls/buns, yogurt} → {sausage}: 139 customers, lift 1.55, normal q 0.026, Monte Carlo p at the floor;
     {cat food} → {other vegetables}: lift 1.46).

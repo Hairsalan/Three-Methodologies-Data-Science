@@ -58,4 +58,4 @@ Status legend: `[ ]` not started · `[~]` in progress · `[x]` done **and verifi
 
 ## Root
 - [x] Root README
-- [ ] Final full verification run (all notebooks + all tests)
+- [x] Final verification: all three notebooks executed with 0 errors and outputs saved; tests 37 / 41 / 21 passed; all three apps passed a live health check (servers stopped afterwards); see each `reports/verification_log.md`

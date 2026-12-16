@@ -35,3 +35,6 @@ tools/p1_*.py
 01_CRISP_DM_Telco_Churn/reports/demo_video_script.md
 02_SEMMA_Adult_Income/reports/demo_video_script.md
 03_KDD_Groceries/reports/demo_video_script.md
+
+# Demo video scripts as PDF: kept locally, not part of the repository
+*/reports/demo_video_script.pdf
