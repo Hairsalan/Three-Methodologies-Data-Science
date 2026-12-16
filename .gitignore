@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Raw datasets: never commit (download with the documented scripts)
+*/data/*
+!*/data/README.md
+
+# Credentials / secrets: NEVER commit
+kaggle.json
+.kaggle/
+.env
+*.pem
+secrets.toml
+.streamlit/secrets.toml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Scratch outputs of the helper tools (not deliverables)
+tools/*.txt
+tools/*.csv
+tools/*.log
+tools/p1_*.py
+
+# Video/demo narration scripts: kept locally, not part of the repository
+01_CRISP_DM_Telco_Churn/reports/demo_video_script.md
+02_SEMMA_Adult_Income/reports/demo_video_script.md
+03_KDD_Groceries/reports/demo_video_script.md

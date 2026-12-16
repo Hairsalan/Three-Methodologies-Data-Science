@@ -1,0 +1,90 @@
+{
+  "model_name": "Logistic regression",
+  "best_params": {
+    "C": 0.1,
+    "class_weight": null
+  },
+  "threshold": 0.33,
+  "threshold_rule": "max expected profit on training OOF predictions",
+  "high_cutoff": 0.656,
+  "high_cutoff_rule": "90th percentile of training OOF scores (top risk decile)",
+  "business_assumptions": {
+    "contact_cost": 50.0,
+    "success_rate": 0.3,
+    "value_saved": 500.0
+  },
+  "features": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "num_services",
+    "avg_monthly_spend",
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "numeric_features": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "num_services",
+    "avg_monthly_spend"
+  ],
+  "categorical_features": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "train_rows": 5634,
+  "test_rows": 1409,
+  "train_churn_rate": 0.2653532126375577,
+  "test_metrics": {
+    "accuracy": 0.7608232789212207,
+    "precision": 0.5370741482965932,
+    "recall": 0.7165775401069518,
+    "f1": 0.6139747995418099,
+    "roc_auc": 0.8409258828696169,
+    "pr_auc": 0.6339988115443089
+  },
+  "test_recall_95ci": [
+    0.6694152737214938,
+    0.7597988699000449
+  ],
+  "cv_metrics": {
+    "cv_pr_auc": 0.659609122517343,
+    "cv_roc_auc": 0.8452769778932169,
+    "cv_f1": 0.5894060548960293
+  },
+  "versions": {
+    "python": "3.10.4",
+    "sklearn": "1.7.2",
+    "pandas": "2.3.3"
+  },
+  "created": "2026-12-15"
+}

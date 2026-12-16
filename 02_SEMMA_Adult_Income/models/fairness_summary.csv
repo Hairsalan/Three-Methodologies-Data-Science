@@ -1,0 +1,7 @@
+attribute,features,demographic_parity_ratio,demographic_parity_difference,equal_opportunity_difference,equalized_odds_difference,precision_difference
+age band,full,0.0235,0.4019,0.4259,0.4259,0.1493
+age band,unaware,0.0295,0.4512,0.4633,0.4633,0.122
+race,full,0.4043,0.1558,0.36,0.36,0.2418
+race,unaware,0.4238,0.1684,0.3333,0.3333,0.2474
+sex,full,0.3301,0.2055,0.0715,0.0841,0.014
+sex,unaware,0.3556,0.2214,0.0677,0.1005,0.0553
