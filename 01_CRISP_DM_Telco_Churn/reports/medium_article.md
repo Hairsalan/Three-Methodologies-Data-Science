@@ -2,8 +2,6 @@
 
 *A walk through all six CRISP-DM phases on a public (fictional) IBM sample dataset, with the code, the numbers and the mistakes.*
 
-> Draft for Medium. Not yet published.
-
 ---
 
 Every subscription business has a slow leak. In telecom it is called **churn**: customers quietly

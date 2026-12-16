@@ -79,7 +79,7 @@ Kaggle API or a manual upload instead (see `data/README.md`).
 
 ## Documents
 * [Academic methodology report](reports/methodology_report.md)
-* [Medium article draft](reports/medium_article.md) (a draft; not published)
+* [Medium article](reports/medium_article.md)
 * [Code and artifact walkthrough](reports/walkthrough.md)
 * [Demo video script and recording checklist](reports/demo_video_script.md)
 * [Deployment guide](reports/deployment.md) (the app has **not** been deployed publicly)

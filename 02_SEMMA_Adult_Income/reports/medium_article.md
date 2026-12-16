@@ -1,6 +1,6 @@
 # Accurate, Not Fair: Walking a Census Income Model Through SEMMA
 
-*Draft article. It has not been published. All numbers come from the project notebook
+*All numbers come from the project notebook
 (`02_SEMMA_Adult_Income.ipynb`), executed end to end.*
 
 ---

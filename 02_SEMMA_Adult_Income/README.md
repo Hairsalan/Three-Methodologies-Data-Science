@@ -67,7 +67,7 @@ self-contained (the project module is embedded) and downloads the data automatic
 
 ## Documents
 * [Academic methodology report](reports/methodology_report.md)
-* [Medium article draft](reports/medium_article.md) (a draft; not published)
+* [Medium article](reports/medium_article.md)
 * [Code and artifact walkthrough](reports/walkthrough.md)
 * Video walkthrough: will be provided separately
 * [Deployment guide](reports/deployment.md) (the app has **not** been deployed publicly)

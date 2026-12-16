@@ -2,7 +2,7 @@
 
 *A KDD walkthrough of the Kaggle Groceries data, and why "lift > 1" is not a discovery.*
 
-> Draft for Medium. **Not published.** All numbers come from the project notebook (`03_KDD_Groceries.ipynb`).
+> All numbers come from the project notebook (`03_KDD_Groceries.ipynb`).
 
 Market basket analysis is often the first data-mining technique people learn: run Apriori, sort by lift, and announce that
 people who buy sausage also buy yogurt. I ran it on the popular Kaggle *Groceries* dataset, following the KDD process

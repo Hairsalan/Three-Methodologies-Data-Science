@@ -28,7 +28,7 @@ Status legend: `[ ]` not started · `[~]` in progress · `[x]` done **and verifi
 | Critique log: review cycle 2 | [x] | [x] | [x] | |
 | Academic methodology report | [x] | [x] | [x] | `reports/methodology_report.md` |
 | Project README | [x] | [x] | [x] | |
-| Medium article (draft, not published) | [x] | [x] | [x] | `reports/medium_article.md` |
+| Medium article | [x] | [x] | [x] | `reports/medium_article.md` |
 | Code & artifact walkthrough | [x] | [x] | [x] | `reports/walkthrough.md` |
 | Demo video script + recording checklist | [x] | [x] | [x] | `reports/demo_video_script.md` (local; excluded from git by the owner's `.gitignore` rule) |
 | Deployment documentation | [x] | [x] | [x] | `reports/deployment.md` (no public deployment claimed) |

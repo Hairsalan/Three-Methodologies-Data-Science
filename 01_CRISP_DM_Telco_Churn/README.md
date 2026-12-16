@@ -58,7 +58,7 @@ python app/batch_score.py data/Telco-Customer-Churn.csv scores.csv
 
 ## Documents
 * [Academic methodology report](reports/methodology_report.md)
-* [Medium article draft](reports/medium_article.md) (not published)
+* [Medium article](reports/medium_article.md)
 * [Code and artifact walkthrough](reports/walkthrough.md)
 * Video walkthrough: will be provided separately
 * [Deployment guide](reports/deployment.md)
